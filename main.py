@@ -1,4 +1,4 @@
-"""Black Opium inspired kitchen perfume, first draft after team review.
+"""Black Opium inspired kitchen perfume, revised after team review.
 
 Gemini supplied the structure, Nemotron flagged safety first, so the
 batch is a moderate 15 percent fragrance load with patch-test notes.
